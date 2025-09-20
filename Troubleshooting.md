@@ -392,13 +392,12 @@ void printMemoryInfo() {
 4. **Logs**: Analyze system logs for error patterns
 
 ### Community Support
-- **GitHub Issues**: [Report bugs and request features](https://github.com/yourusername/esp32-face-door-lock/issues)
-- **Discussions**: [Community discussions](https://github.com/yourusername/esp32-face-door-lock/discussions)
+- **GitHub Issues**: [Report bugs and request features](https://github.com/qzdevz/esp32-face-door-lock/issues)
+- **Discussions**: [Community discussions](https://github.com/qzdevz/esp32-face-door-lock/discussions)
 - **Stack Overflow**: Tag questions with `esp32-cam` and `face-recognition`
 
 ### Professional Support
-- **Email**: support@yourdomain.com
-- **Documentation**: Complete guides and tutorials
+- **Email**: mahardikaputr47@gmail.com - **Documentation**: Complete guides and tutorials
 - **Remote Assistance**: Screen sharing for complex issues
 
 ## 📋 Maintenance Checklist
