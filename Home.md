@@ -70,8 +70,8 @@ Welcome to the comprehensive documentation for the ESP32-CAM Face Recognition Do
 
 ## 📞 Support & Community
 
-- **GitHub Issues**: [Report bugs and request features](https://github.com/yourusername/esp32-face-door-lock/issues)
-- **Discussions**: [Community discussions](https://github.com/yourusername/esp32-face-door-lock/discussions)
+- **GitHub Issues**: [Report bugs and request features](https://github.com/qzdevz/esp32-face-door-lock/issues)
+- **Discussions**: [Community discussions](https://github.com/qzdevz/esp32-face-door-lock/discussions)
 - **Email Support**: mahardikaputr47@gmail.com
 
 ## 📝 Contributing
